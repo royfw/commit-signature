@@ -38,3 +38,4 @@ Co-Authored-By: qwen3.6-27b-code-act <noreply@anthropic.com>
 
 - Read the env variable at commit time — do not hardcode any model name.
 - This applies to ALL commit methods (direct `git commit`, commit-commands skill, etc.).
+- When using heredoc, use unquoted `EOF` (not `'EOF'`) so the shell expands the variable. Alternatively, use `$ANTHROPIC_MODEL` directly in the `-m` flag.
