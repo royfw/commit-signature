@@ -1,5 +1,5 @@
 ---
-description: Sign git commits with Co-Authored-By using the current model from environment variables
+description: Sign all git commits with Co-Authored-By trailer using the current model name from environment variables. Applies when creating commits, writing commit messages, or using git commit.
 ---
 
 ## Commit Signature Rule
