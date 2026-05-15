@@ -1,5 +1,8 @@
 ---
+name: commit-signature
 description: Sign all git commits with Co-Authored-By trailer using the current model name from environment variables. Applies when creating commits, writing commit messages, or using git commit.
+metadata:
+  version: "1.0"
 ---
 
 ## Commit Signature Rule
@@ -12,7 +15,8 @@ Read the model name in this priority order (use first non-empty value):
 
 1. Environment variable `ANTHROPIC_MODEL`
 2. Environment variable `CLAUDE_MODEL`
-3. `~/.claude/settings.json` field `model`
+3. Environment variable `MODEL_NAME`
+4. The model name from the agent's own configuration/runtime, if accessible
 
 If none are available, omit the `Co-Authored-By` line.
 
